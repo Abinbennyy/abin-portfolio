@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:30px 100px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+z-index:100;
+}
+
+.logo{
+font-size:2em;
+color:#555;
+}
+
+.logo span{
+color:#7d2ae8;
+}
+
+.navigation{
+margin-left:-300px;
+}
+
+.navigation a{
+font-size:1.1em;
+color:#555;
+text-decoration:none;
+margin-right:40px;
+font-weight:500;
+transition:.3s;
+}
+
+.navigation a:hover{
+color:#7d2ae8;
+}
+
+.btn-talk{
+color:#fff;
+text-decoration:none;
+padding:8px 35px;
+background:#7d2ae8;
+border-radius:10px;
+border:2px solid #7d2ae8;
+font-weight:500;
+}
+
+.contact{
+padding:150px 100px;
+}
+
+.contact h1{
+font-size:3em;
+margin-bottom:30px;
+color:#555;
+}
+
+.contact-form{
+max-width:500px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+padding:10px 30px;
+background:#7d2ae8;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.contact-form button:hover{
+background:#5a1dbd;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h2 class="logo"><span>A</span>bin.</h2>
+
+<nav class="navigation">
+    <a href="home.html">Home</a>
+    <a href="Skills.html">Skill</a>
+    <a href="experience.html">Education</a>
+    <a href="education.html">Experience</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<a href="#" class="btn-talk">Let's Talk</a>
+</header>
+
+<section class="contact">
+
+<h1>Contact Me</h1>
+
+<div class="contact-form">
+
+<form>
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+
+</section>
+
+</body>
+</html>
